@@ -1,0 +1,13 @@
+
+--- Executive Energy Consumption Summary ---
+
+Total Campus Consumption (period): 30,382.40 kWh
+Highest Consuming Building: Building A
+Average Daily Consumption: 4,340.34 kWh
+Peak Load Time: 2024-12-02 at 23:00
+
+Recommendations:
+ - Investigate highest consuming building for energy-saving opportunities.
+ - Consider demand-side management during the identified peak period.
+
+-------------------------------------------
